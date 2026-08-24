@@ -86,7 +86,7 @@ repository. To view the interactive dashboard:
 3. All data is embedded — no external connections needed
 
 Power BI Online Link (requires Microsoft account):
-https://app.powerbi.com/groups/me/reports/9244b553-37d3-4c46-922a-d5370bc24e79/f1d35ffbbed0bdedd577?experience=power-bi
+https://app.powerbi.com/groups/me/reports/9244b553-37d3-4c46-922a-d5370bc24e79/f1d35ffbbed0bdedd577?ctid=3db26e25-ecd9-44fb-844a-37b994f62d12&experience=power-bi&bookmarkGuid=d0c6fb84-5093-437c-83e7-18e7393ce2f1
 How to Open
 Download `DA-03.pbix`
 Open with Power BI Desktop (free — download from microsoft.com/power-bi)
@@ -97,7 +97,7 @@ Author
 Emmanuel Orji Nwevo
 Data Analytics Trainee — 3MTT NextGen Cohort
 Abakaliki, Ebonyi State, Nigeria
-Email: nwevoemman@gmail.com
+Email: jachinmanwevo@gmail.com
 GitHub: github.com/Jachinma-Nwevo
 > *Submitted for the 3MTT NextGen Capstone Project & Portfolio Phase*
 > *Data Analysis & Visualization Track — DA-03*
