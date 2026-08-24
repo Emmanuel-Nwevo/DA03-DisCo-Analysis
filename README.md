@@ -77,6 +77,16 @@ Five key findings derived from the data with data limitation notes and source ci
 Page 3 — Recommendations
 Four actionable recommendations for NERC, DisCos, and policymakers based on the analysis findings.
 ---
+The Power BI dashboard file (.pbix) is included in this 
+repository. To view the interactive dashboard:
+
+1. Download DA-03.pbix from this repository
+2. Open with Power BI Desktop (free download from 
+   microsoft.com/power-bi)
+3. All data is embedded — no external connections needed
+
+Power BI Online Link (requires Microsoft account):
+https://app.powerbi.com/groups/me/reports/9244b553-37d3-4c46-922a-d5370bc24e79/f1d35ffbbed0bdedd577?experience=power-bi
 How to Open
 Download `DA-03.pbix`
 Open with Power BI Desktop (free — download from microsoft.com/power-bi)
